@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+chatbot_env/
+faiss_store/
+.idea/
+git
